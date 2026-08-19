@@ -1,3 +1,5 @@
+
+
 # Android-Studio-Plugins
 
 现在Android的开发者基本上都使用Android Studio进行开发(如果你还在使用eclipse那也行，毕竟你乐意怎么样都行)。使用好Android Studio插件能大量的减少我们的工作量。
@@ -356,7 +358,7 @@ Force clear delaying & no longer needed Gradle tasks.
 ![](https://camo.githubusercontent.com/cb48bca7f8bd0b513f350f7320c74054d1b9fbce/687474703a2f2f6936352e74696e797069632e636f6d2f726a687863382e706e67)
 
 # 54.[MVPHelper](http://androidwing.net/index.php/27)
-一款Intellj IDEA 和Android Studio的插件，可以为MVP生成接口以及实现类，解放双手。
+一款IntelliJ IDEA 和Android Studio的插件，可以为MVP生成接口以及实现类，解放双手。
 具体请查看[Android Studio插件之MVPHelper，一键生成MVP代码](http://androidwing.net/index.php/27)一文
 
 ![](https://github.com/githubwing/MVPHelper/raw/master/img/mvp_presenter.gif)
